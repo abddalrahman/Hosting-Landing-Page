@@ -41,7 +41,7 @@ A single-page static website built using HTML, CSS, and JavaScript, created on *
 
 - index.html
 - README.md
--assets
+- assets
   - images
   - css
     - main.css
