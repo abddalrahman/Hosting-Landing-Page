@@ -41,11 +41,12 @@ A single-page static website built using HTML, CSS, and JavaScript, created on *
 
 - index.html
 - README.md
-- images
-- css
-  - main.css
-- js
-  - main.js
+-assets
+  - images
+  - css
+    - main.css
+  - js
+    - main.js
 
 ## 🔗 Live Preview
 
